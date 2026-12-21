@@ -1,0 +1,30 @@
+package com.cndtnl;
+import java.util.Scanner;
+// greatst of the two numbrs
+public class Conditional9 {
+
+	public static void main(String[] args) {
+		Scanner sc = new Scanner (System.in);
+		System.out.println("enter a number");
+		int a = sc.nextInt();
+		System.out.println("enter a number");
+		int b = sc.nextInt();
+		System.out.println("enter a number");
+		int c = sc.nextInt();
+		 
+		if(a>b&& a>c) {
+			System.out.println("a is greater" +a);
+		} else if (b>a&&b>c) {
+			System.out.println("b is greaer"+b);
+		}else {
+			System.out.println("c is greaer"+c);
+		}
+		
+		
+		
+		
+		
+
+	}
+
+}
